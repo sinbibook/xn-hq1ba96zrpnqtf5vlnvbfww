@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      html.tpl-loading body {
+        opacity: 0;
+      }
+      body {
+        opacity: 1;
+        transition: opacity 0.3s ease;
+      }
+    </style>
+    <script>
+      document.documentElement.classList.add('tpl-loading');
+      window.__tplReveal = function () {
+        document.documentElement.classList.remove('tpl-loading');
+      };
+      setTimeout(function () {
+        window.__tplReveal && window.__tplReveal();
+      }, 3000);
+    </script>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta property="og:type" content="website" />
+    <title data-page-title>춘천 남이섬 엘도라도 키즈 스파 펜션 - 홈</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" type="text/css" href="styles/theme.css" />
+    <link rel="stylesheet" type="text/css" href="styles/reset.css" />
+    <link rel="stylesheet" type="text/css" href="styles/style.css" />
+    <link rel="stylesheet" type="text/css" href="styles/popup.css" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="//cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css"
+    />
+    <!-- Open Graph Meta Tags for Social Media -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="춘천 남이섬 엘도라도 키즈 스파 펜션 - 홈" />
+  <meta property="og:description" content="춘천 남이섬 인근 엘도라도 키즈 스파 펜션입니다. 유아용품완비, 엘리시안강촌, 북한강 리버뷰를 감상하며 스파와 바베큐를 즐겨보세요." />
+  <meta property="og:image" content="https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/BnUY7hjI5EoO.jpg" />
+  <meta property="og:url" content="https://xn--hq1ba96zrpnqtf5vlnvbfww.com" />
+
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="춘천 남이섬 엘도라도 키즈 스파 펜션 - 홈" />
+  <meta name="twitter:description" content="춘천 남이섬 인근 엘도라도 키즈 스파 펜션입니다. 유아용품완비, 엘리시안강촌, 북한강 리버뷰를 감상하며 스파와 바베큐를 즐겨보세요." />
+  <meta name="twitter:image" content="https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/BnUY7hjI5EoO.jpg" />
+  <meta name="naver-site-verification" content="3c750a4d64e8e21e4499b8e4ec602386ab2aa2ef" />
+  <meta name="google-site-verification" content="kK7gqkRxy92GIO-eLmxQcGNND3vDI_cd-Gana1cBoFM" />
+</head>
+
+  <body oncontextmenu="return false;" onselectstart="return false" ondragstart="return false;">
+    <div id="wrap">
+      <div id="header-wrap"></div>
+
+      <div id="container">
+        <!-- ── 인트로 영상 밴드 ────────────────────────────
+             원본(vicenahouse)은 히어로 **위**에 `<video autoplay muted playsinline>` 한 장을
+             통째로 얹는다. `.vimeoWrap` 에는 CSS 규칙이 하나도 없어서
+             `<video width="100%">` 가 그대로 문서 흐름에 놓이는 밴드다(KIDS1 · F 와 같은 구조).
+             ⚠️ **히어로가 아니라 `signature` 블록이다** — 히어로는 아래 `.main_visual` 슬라이더고
+                이건 별개 영역이다. signature 의 문구는 `.main_room` 이 쓰고 영상만 여기로 온다.
+             ⚠️ `mediaType` 이 `'video'` 일 때만 노출한다(image/video 택일).
+             ⚠️ 깜빡임 방지 — 숨긴 채로 시작하고 매퍼가 영상이 있을 때만 연다. -->
+        <!-- data-* : data-index-hero-video-wrap / -video (signature.videos[0], mediaType==='video') -->
+        <div class="vimeoWrap" data-index-hero-video-wrap style="display: none">
+          <video
+            data-index-hero-video
+            width="100%"
+            controls
+            autoplay
+            muted
+            playsinline
+            preload="none"
+          ></video>
+        </div>
+
+        <!-- ── 히어로 ──────────────────────────────────────
+             ⚠️ 이 스킨의 index 히어로에는 **문구 자리가 없다.** 슬라이드 + 좌우
+                화살표 + fraction 페이징뿐이다(`.visual_txt` 는 서브 히어로 전용).
+                그래서 `hero.title` / `hero.description` 은 index 에서 쓰이지 않는다.
+             ⚠️ 슬라이드는 `<img>` 가 아니라 배경 그 자체다. -->
+        <div class="main_visual visual">
+          <div class="visual_box">
+            <!-- prettier-ignore -->
+            <div class="swiper-arw swiper-button-prev" style="background:url(images/common/ico_visual_prev.png) 50%;background-size:auto 100%;">prev</div>
+            <!-- prettier-ignore -->
+            <div class="swiper-arw swiper-button-next" style="background:url(images/common/ico_visual_next.png) 50%;background-size:auto 100%;">next</div>
+            <div class="paging swiper-pagination"></div>
+            <div class="swiper-container">
+              <div class="swiper-wrapper" data-index-hero-slides></div>
+            </div>
+          </div>
+        </div>
+        <!--// main_visual -->
+
+        <section id="content" class="main">
+          <!-- ── 객실 미리보기 ─────────────────────────────
+               문구는 `signature`, 카드는 `customFields.roomtypes[]` 에서 온다. -->
+          <!-- prettier-ignore -->
+          <div class="main_room" style="background:url(images/common/main_room_bg.webp) no-repeat 100% 100%;background-size:cover;">
+            <div class="inner">
+              <div class="title_box">
+                <h3 data-index-room-title></h3>
+                <p class="sub_txt" data-index-room-description></p>
+              </div>
+              <div class="swiper-container">
+                <div class="swiper-arw swiper-button-prev">prev</div>
+                <div class="swiper-arw swiper-button-next">next</div>
+                <div class="swiper-wrapper" data-index-room-list></div>
+              </div>
+            </div>
+            <!-- ⚠️ 장식은 `.main_room` **안쪽**의 `.bg_wrap > .ico_wrap` 이다.
+                 `.bg_wrap` 이 `position:absolute; width/height:100%; z-index:-1` 로
+                 `.main_room`(position:relative)을 꽉 채우는 기준 박스라,
+                 이걸 빼거나 `.main_room` 밖에 두면 `.ico`(position:absolute)가
+                 엉뚱한 조상에 붙어 **히어로 영역으로 올라간다.**
+                 배경 이미지는 여기선 쓰지 않는다(`.bg` 없음) — 풍선만 띄운다. -->
+            <div class="bg_wrap">
+              <div class="ico_wrap">
+                <!-- prettier-ignore -->
+                <div class="ico ico01" style="background:url(images/common/ico_kids01.png) no-repeat 100% 100%;background-size:auto 100%;"></div>
+                <!-- prettier-ignore -->
+                <div class="ico ico02" style="background:url(images/common/ico_kids02.png) no-repeat 100% 100%;background-size:auto 100%;"></div>
+              </div>
+            </div>
+          </div>
+          <!--// main_room -->
+
+          <!-- ── 시설 슬라이더 ─────────────────────────────
+               ⚠️ 슬라이드에는 사진과 링크뿐이다. 시설명은 `data-name` 으로 들고
+                  있다가 슬라이드가 바뀔 때 `.title_box h4` 에 찍힌다.
+                  매퍼가 `data-name` 을 반드시 채워야 한다 — 비우면 제목이 빈칸이 된다. -->
+          <div class="main_special" data-index-special-section>
+            <div class="swiper-container">
+              <div class="swiper-wrapper" data-index-special-list></div>
+            </div>
+            <!-- prettier-ignore -->
+            <div class="txt_box" style="background:url(images/common/main_special_bg.webp) no-repeat 100% 100%;background-size:cover;">
+              <div class="title_box">
+                <div>
+                  <h3 data-index-special-title></h3>
+                  <p class="sub_txt" data-index-special-description></p>
+                  <h4></h4>
+                  <div class="arw">
+                    <div class="swiper-arw swiper-button-prev"></div>
+                    <div class="swiper-arw swiper-button-next"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--// main_special -->
+
+          <!-- ── 4타일 내비 ────────────────────────────────
+               ⚠️ 고정 4칸이고 링크 대상이 전부 고정 페이지다.
+                  CSS 는 `nth-of-type` 으로 58.5% / 39.8% 를 번갈아 주는 비대칭
+                  모자이크라 칸 수를 바꾸면 폭 규칙이 깨진다.
+               ⚠️ 원본 4번째 칸 `Landscape` 는 view.html 로 갔는데, 외경을
+                  main.html 에 흡수했으므로 main.html 로 보낸다.
+               ⚠️ 타일은 hover 해야 막·점선·문구가 뜬다. 평소엔 사진만 보인다. -->
+          <div class="main_bnr">
+            <div class="title_box">
+              <h3 data-index-bnr-title></h3>
+              <p class="sub_txt" data-index-bnr-description></p>
+            </div>
+            <ul class="bnr_wrap inner" data-index-bnr-list>
+              <li>
+                <a href="./main.html"></a>
+                <div class="txt_box">
+                  <strong>About</strong>
+                  <p>펜션소개</p>
+                </div>
+              </li>
+              <li>
+                <a href="./reservation.html"></a>
+                <div class="txt_box">
+                  <strong>Reservation</strong>
+                  <p>이용안내</p>
+                </div>
+              </li>
+              <li>
+                <a href="./directions.html"></a>
+                <div class="txt_box">
+                  <strong>Location</strong>
+                  <p>오시는길</p>
+                </div>
+              </li>
+              <li>
+                <a href="./main.html"></a>
+                <div class="txt_box">
+                  <strong>Landscape</strong>
+                  <p>외경보기</p>
+                </div>
+              </li>
+            </ul>
+            <div class="bnr_bg">
+              <!-- prettier-ignore -->
+              <div style="background:url(images/common/main_bnr_top.png) no-repeat 50% 0;background-size:100% auto;"></div>
+              <!-- prettier-ignore -->
+              <div class="for_m" style="background:url(images/common/main_bnr_top_m.png) no-repeat 50% 0;background-size:100% auto;"></div>
+            </div>
+            <div class="bg_wrap">
+              <!-- prettier-ignore -->
+              <div class="bg" style="background:url(images/common/bnr_bg.png) no-repeat 50% 100%;background-size:100% auto;"></div>
+              <!-- prettier-ignore -->
+              <div class="bg for_m" style="background:url(images/common/bnr_bg_m.webp) no-repeat 50% 100%;background-size:100% auto;"></div>
+              <div class="ico_wrap">
+                <!-- prettier-ignore -->
+                <div class="ico ico03" style="background:url(images/common/ico_kids03.png) no-repeat 100% 100%;background-size:auto 100%;"></div>
+                <!-- prettier-ignore -->
+                <div class="ico ico04" style="background:url(images/common/ico_kids04.png) no-repeat 100% 100%;background-size:auto 100%;"></div>
+                <!-- prettier-ignore -->
+                <div class="ico ico05" style="background:url(images/common/ico_kids05.png) no-repeat 100% 100%;background-size:100% auto;"></div>
+                <!-- prettier-ignore -->
+                <div class="ico ico06" style="background:url(images/common/ico_rabbit.png) no-repeat 100% 100%;background-size:100% auto;"></div>
+              </div>
+            </div>
+          </div>
+          <!--// main_bnr -->
+
+          <!-- ── 패럴랙스 밴드 ─────────────────────────────
+               배경은 `background-attachment:fixed` 다. 문구는 원본이
+               `Happy Family Vacation in {영문 숙소명}` 이라 nameEn 에서 유도한다. -->
+          <div class="main_fixed" data-index-fixed-section data-index-fixed-bg>
+            <strong data-index-fixed-caption></strong>
+            <div class="btn_wrap">
+              <a href="#" class="btn_reserve" target="_blank" data-booking-link>예약하기</a>
+            </div>
+          </div>
+          <!--// main_fixed -->
+        </section>
+      </div>
+      <!--// container -->
+
+      <div id="footer-wrap"></div>
+    </div>
+
+    <div id="popup-container"></div>
+
+    <script src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="//cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+    <script src="js/image-helpers.js"></script>
+    <script src="js/preview-handler.js"></script>
+    <script src="js/data-mapper/core/base-mapper.js"></script>
+    <script src="js/data-mapper/pages/header-footer-mapper.js"></script>
+    <script src="js/data-mapper/pages/index-mapper.js"></script>
+    <script src="js/header-footer-loader.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/pages/index.js"></script>
+    <script src="js/popup.js"></script>
+  </body>
+</html>

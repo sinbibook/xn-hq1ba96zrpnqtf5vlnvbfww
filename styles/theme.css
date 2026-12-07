@@ -1,0 +1,66 @@
+@charset "UTF-8";
+
+/* Theme CSS — t-template-KIDS2 (원본 리우네.kr / 대조 pinetreekids.co.kr)
+
+   ⚠️ 백오피스(`js/preview-handler.js`)가 덮어쓰는 토큰은 아래 5개뿐이다.
+      다른 이름을 추가해도 업주가 바꿀 수 없다.
+
+   ⚠️ 웹폰트 `@import` 는 `styles/reset.css` 에 있다. 여기서 또 부르지 않는다.
+
+   ⚠️ **두 원본은 색이 완전히 같다** — `#e59872`(코랄/피치) 단일 계열이다.
+      「두 사이트가 갈리는 색」을 근거로 토큰을 고를 수 없어서 역할로 정했다. */
+
+:root {
+  /* ── 페이지 바탕 ────────────────────────────────────────
+     원본은 `body` / `#wrap` / `#container` 어디에도 배경 선언이 없다.
+     즉 **브라우저 기본 흰색**이 바탕이고, 스킨의 큰 면이 그 위에 `#fff` 로 얹힌다.
+
+     치환한 곳(면 9개) — 헤더 / aside 패널 / 객실 카드 / 표 셀 /
+       `.table_wrap .btn_wrap .btn_reserve` 와 `.location_info dt h4` 의
+       **배경 + box-shadow**. 뒤 둘은 가로선 위에 바탕색을 덮어 글자 주변을 뚫는
+       기법이라 **반드시 페이지 바탕과 같아야 한다.**
+
+     ⚠️ `styles/style.css` 에 `body { background: var(--color-primary) }` 를
+        새로 넣었다(원본에 없다). 이게 없으면 토큰을 바꿔도 바탕이 안 바뀐다.
+     ⚠️ **대비용 흰색 14곳은 리터럴 `#fff` 로 남겼다** — 코랄 배경 위 글씨
+        (`.depth_box li`), 사진 위 글씨(`.visual_txt`, `.header.on .depth1_a`,
+        `.main_fixed strong`), hover 시 코랄로 채워질 때의 글씨색 등이다.
+        바탕이 바뀌어도 흰색이어야 하므로 토큰을 물리면 안 된다. */
+  --color-primary: #fff;
+
+  /* ── 브랜드 포인트 ──────────────────────────────────────
+     이 스킨의 색은 사실상 이 하나다. 브랜드 계열 11종이 전부 **Hue 19~24°**
+     같은 색상이고 명도·채도만 다르다.
+
+     치환한 곳(36회) — `.title_box h3` / 서브 히어로 `h2` / 활성 탭
+       (`.sub_cate_wrap li.on`) / `.depth_box` 배경 / 예약 버튼 /
+       `.location_info dt:before` 가로선 / 로고 텍스트 폴백.
+
+     ⚠️ 보조색 `#bd9c8c`(15회, `.sub_txt`·비활성 탭·`.about_bnr` 본문)는
+        같은 색상의 흐린 톤이라 `color-mix` 로 **유도**한다(아래).
+     ⚠️ 나머지 연한 틴트(`#f2ccb9` `#f9ebe4` `#f2d8c8` `#f1dacf` `#fcf4f0`
+        `#fefbf9` `#e5a280` `#d08a68`)는 각 1~3회뿐이고 명도·채도가 제각각이라
+        리터럴로 둔다 — 공식으로 묶으면 틀어졌을 때 푸터가 통째로 깨진다.
+        (사용자 판단 2026-09-15 — 「본색 + 흐린색 2종만」) */
+  --color-secondary: #e59872;
+
+  /* ── 폰트 ──────────────────────────────────────────────
+     원본이 실제로 쓰는 서체는 3종이다.
+
+     ⚠️ `Cafe24Oneprettynight` 는 `.visual .visual_txt strong` 이 부르지만
+        `@font-face` 선언이 어디에도 없어 실제로는 Pretendard 로 떨어진다. 싣지 않는다.
+     ⚠️ `Dancing Script` 는 `.about_bnr .txt_box h4` **한 곳뿐**이라 리터럴로 둔다.
+        영문 슬롯은 하나인데 Pacifico(10곳)가 쓰고 있어 자리가 없다.
+        (사용자 판단 2026-09-15) */
+
+  /* 영문 제목·라벨 (10곳) — `.title_box h3`/`h4` / 서브 히어로 `h2` / 로고 /
+     `.main_bnr .txt_box strong` / `.main_fixed strong` / `.location_info dt h4` /
+     `.visual .paging span` / `.footer_wrap .ft_logo .en` */
+  --font-en-main: 'Pacifico';
+
+  /* 한글 제목 — 원본은 한글 제목에 별도 서체를 쓰지 않는다(`.ff_notokr` = Pretendard) */
+  --font-ko-main: 'Pretendard';
+
+  /* 한글 본문 — reset.css 전역 기본 서체 */
+  --font-ko-sub: 'Pretendard';
+}

@@ -1,0 +1,109 @@
+<!-- 원본 리우네.kr 의 `.footer_wrap` 마크업.
+     ⚠️ 원본은 `.ft_logo` 에 `<img>` 와 `<p>`(숙소명)를 같이 둔다.
+        `<p class="en">` 영문명 줄은 로고가 비었을 때만 매퍼가 채워 보인다
+        (원본 리우네는 주석 처리, cnblueyeosu 는 로고 이미지 대신 이 줄을 쓴다). -->
+<div class="footer_wrap">
+  <div class="inner">
+    <div class="footer">
+      <!-- ⚠️ 원본은 `<p>T.070-…</p>` 평문이고 링크가 아니다.
+           템플릿은 모바일에서 바로 걸 수 있게 `tel:` 링크로 감싸는데, 원본 CSS 에
+           `.tel p a` 규칙이 없어 reset 의 `color:#333` 이 먹는다(검은 글씨가 된다).
+           `.copyright p a` 처럼 `color:inherit` 를 styles/style.css 에서 준다.
+           `T.` 접두는 원본 마크업에 박혀 있던 것이라 그대로 살린다. -->
+      <div class="tel" data-footer-phone-wrap>
+        <!-- prettier-ignore -->
+        <p><a href="#" data-footer-phone-link>T.<span data-footer-phone></span></a></p>
+      </div>
+      <div class="info_box">
+        <!-- data-* 속성 : data-footer-rural-stay-mark-wrap (customFields.footer.ruralStayMarks 또는 기존 ruralStayMark 가 있을 때만 노출, 기본 숨김)
+             data-footer-rural-stay-mark : 농어촌민박사업자 이미지 (표시마크 + 신고번호, alt = description)
+             사업자 정보(대표자/사업자번호/주소) 바로 위, 같은 왼쪽 정렬 독립 줄로 둔다. -->
+        <div class="ft_rural_stay_mark_wrap" data-footer-rural-stay-mark-wrap style="display: none">
+          <img
+            class="ft_rural_stay_mark"
+            src="data:,"
+            alt="농어촌민박사업자"
+            data-footer-rural-stay-mark
+          />
+          <img
+            class="ft_rural_stay_mark"
+            src="data:,"
+            alt="농어촌민박사업자"
+            data-footer-rural-stay-mark
+          />
+          <img
+            class="ft_rural_stay_mark"
+            src="data:,"
+            alt="농어촌민박사업자"
+            data-footer-rural-stay-mark
+          />
+        </div>
+        <div class="info">
+          <p>
+            대표자 :
+            <span data-footer-representative></span>
+          </p>
+          <p>
+            사업자번호 :
+            <span data-footer-business-number></span>
+          </p>
+          <p>
+            주소 :
+            <span data-footer-address></span>
+          </p>
+        </div>
+        <div class="copyright">
+          <p>
+            <a
+              href="http://design.trip11.net/privacy/privacy_policy.html"
+              target="_blank"
+              rel="noopener"
+            >
+              개인정보 처리방침
+            </a>
+          </p>
+          <!-- ⚠️ ybsId 는 URL 쿼리에 그대로 붙는 값이라 토큰 형태만 통과시킨다.
+               `if (!ybsId)` 만으로는 못 막는다 — "YBS ID" 같은 안내 문구도 truthy 라
+               `?ypIdx=YBS ID` 가 만들어진다. 값이 없으면 `<p>` 째 숨긴다. -->
+          <p data-calendar-wrap style="display: none"><a href="#" target="_blank" rel="noopener noreferrer" data-calendar-link>실시간 달력</a></p>
+          <p data-ybs-wrap>
+            <a href="#" target="_blank" rel="noopener" data-ybs-button>야놀자 YBS</a>
+          </p>
+          <p class="copy">
+            <a href="http://trip11.kr/" target="_blank" rel="noopener" data-copyright="COPYRIGHT©{provider}. ALL RIGHTS RESERVED.">
+              COPYRIGHT©(주)트립일레븐. ALL RIGHTS RESERVED.
+            </a>
+          </p>
+        </div>
+      </div>
+      <div class="ft_logo">
+        <img src="data:," alt="" data-logo-image />
+        <p class="en" style="display: none"></p>
+        <p data-footer-property-name></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 모바일 전용 예약 알약. `.for_m` 이라 PC 에서는 뜨지 않는다.
+     ⚠️ **상담하기와 아이콘이 다르다.** 원본은 파일명이 둘 다 `talk.png` 라 헷갈리는데
+        출처가 다르다 — 예약하기는 사이트 로컬(빨강), 상담하기는 bookingplay 외부(파랑).
+        같은 이미지를 쓰면 모바일에서 **예약 버튼이 두 개 뜬 것처럼 보인다.**
+        템플릿은 상담하기 쪽을 `consult.png` 로 따로 저장했다.
+     ⚠️ bottom 값이 상담하기 노출 여부에 따라 갈린다 —
+        매퍼가 `<html data-consult="on|off">` 를 찍고 CSS 가 두 수치를 재현한다. -->
+<div class="ft_btn_reserve for_m on" data-booking-wrap>
+  <a title="실시간예약창" href="#" target="_blank" data-booking-link>
+    <img src="./images/common/talk.png" alt="실시간 예약창" />
+  </a>
+</div>
+
+<!-- 상담하기. partnerType === 'distributor_a' 이고 tripPropertyId 가 있을 때만 뜬다.
+     ⚠️ 원본은 인라인 style 로 position:fixed 를 박아 두고 CSS 에 규칙이 없다.
+        템플릿은 인라인을 걷어내고 styles/style.css 에서 규격으로 잡는다 —
+        규칙이 없으면 버튼이 문서 흐름에 남아 푸터 아래 흰 띠가 된다. -->
+<div id="talk_custom_button" data-consult-wrap>
+  <a title="상담하기" href="#" target="_blank" rel="noopener" data-consult-button>
+    <img src="./images/common/consult.png" alt="상담하기" />
+  </a>
+</div>

@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      html.tpl-loading body {
+        opacity: 0;
+      }
+      body {
+        opacity: 1;
+        transition: opacity 0.3s ease;
+      }
+    </style>
+    <script>
+      document.documentElement.classList.add('tpl-loading');
+      window.__tplReveal = function () {
+        document.documentElement.classList.remove('tpl-loading');
+      };
+      setTimeout(function () {
+        window.__tplReveal && window.__tplReveal();
+      }, 3000);
+    </script>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta property="og:type" content="website" />
+    <title data-page-title>춘천 남이섬 엘도라도 키즈 스파 펜션 - 시설안내</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" type="text/css" href="styles/theme.css" />
+    <link rel="stylesheet" type="text/css" href="styles/reset.css" />
+    <link rel="stylesheet" type="text/css" href="styles/style.css" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="//cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css"
+    />
+    <!-- Open Graph Meta Tags for Social Media -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="춘천 남이섬 엘도라도 키즈 스파 펜션 - 시설안내" />
+  <meta property="og:description" content="춘천 남이섬 인근 엘도라도 키즈 스파 펜션입니다. 유아용품완비, 엘리시안강촌, 북한강 리버뷰를 감상하며 스파와 바베큐를 즐겨보세요." />
+  <meta property="og:image" content="https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/BnUY7hjI5EoO.jpg" />
+  <meta property="og:url" content="https://xn--hq1ba96zrpnqtf5vlnvbfww.com" />
+
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="춘천 남이섬 엘도라도 키즈 스파 펜션 - 시설안내" />
+  <meta name="twitter:description" content="춘천 남이섬 인근 엘도라도 키즈 스파 펜션입니다. 유아용품완비, 엘리시안강촌, 북한강 리버뷰를 감상하며 스파와 바베큐를 즐겨보세요." />
+  <meta name="twitter:image" content="https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/BnUY7hjI5EoO.jpg" />
+  <meta name="naver-site-verification" content="3c750a4d64e8e21e4499b8e4ec602386ab2aa2ef" />
+  <meta name="google-site-verification" content="kK7gqkRxy92GIO-eLmxQcGNND3vDI_cd-Gana1cBoFM" />
+</head>
+
+  <body oncontextmenu="return false;" onselectstart="return false" ondragstart="return false;">
+    <div id="wrap">
+      <div id="header-wrap"></div>
+
+      <div id="container">
+        <!-- 원본 special1~9.html. 시설마다 한 장씩 있는 상세 페이지라
+             `facility.html?id=` 구조가 원본과 그대로 맞는다.
+             ⚠️ 원본 17개 페이지(리우네 9 + pine 8)를 전수 대조했다 — 구성이 같다. -->
+        <section id="content" class="sub3_1 sub_special">
+          <!-- ⚠️ 시설 히어로도 **슬라이더**다(`.sub_visual.visual`).
+               객실 목록의 배경 한 장짜리 `.sub_wide_visual` 과 다르다. -->
+          <div class="sub_visual visual">
+            <div class="visual_box">
+              <!-- prettier-ignore -->
+              <div class="swiper-arw swiper-button-prev" style="background:url(images/common/ico_visual_prev.png) 50%;background-size:auto 100%;">prev</div>
+              <!-- prettier-ignore -->
+              <div class="swiper-arw swiper-button-next" style="background:url(images/common/ico_visual_next.png) 50%;background-size:auto 100%;">next</div>
+              <div class="paging swiper-pagination"></div>
+              <div class="swiper-container">
+                <div class="swiper-wrapper" data-facility-hero-slides></div>
+              </div>
+            </div>
+          </div>
+          <!--// sub_visual -->
+
+          <div class="sub_cont">
+            <!-- ── 시설 탭 ──────────────────────────────────────────
+                 ⚠️ 객실 탭과 마크업은 같지만 「미리보기」 같은 **고정 첫 칸이 없다.**
+                    첫 시설이 곧 첫 칸이다. `renderRoomTabs` 를 쓰지 않고 따로 만든다.
+                 ⚠️ Swiper 가 아니라 `display:inline-block` 평면 목록이다. -->
+            <div class="sub_cate_wrap">
+              <ul data-facility-tabs></ul>
+            </div>
+
+            <div class="table_wrap inner">
+              <!-- ⚠️ h4 = **영문 라벨** / h3 = **한글명** 순서다.
+                   index `.main_room` 카드(h4=객실명 / p=구조)와 순서가 반대다.
+                   ⚠️ 원본은 여기에 시설 영문명(`Swimming Pool` 등)을 넣지만
+                      **백오피스는 시설 영문명을 내려주지 않는다.** 시설마다 다른 값을
+                      만들 수 없으므로 고정 문구 `Special Point` 로 간다.
+                      (index `.main_special` 의 제목과 같은 문구다.) -->
+              <div class="title_box">
+                <h4>Special Point</h4>
+                <h3 class="ff_notokr" data-facility-name></h3>
+                <p class="sub_txt" data-facility-description></p>
+              </div>
+
+              <!-- 이용안내. 원본 special9 는 값이 없어 이 블록을 **주석 처리**해 뒀다.
+                   템플릿도 값이 없으면 블록째 만들지 않는다. -->
+              <div class="special_cont" data-facility-guide-wrap>
+                <p data-facility-guide></p>
+              </div>
+
+              <div class="btn_wrap" data-booking-wrap>
+                <a href="#" target="_blank" class="btn_reserve" data-booking-link>예약하기</a>
+              </div>
+            </div>
+
+            <!-- ── 시설 사진 ────────────────────────────────────────
+                 ⚠️ **원본은 「배너 1장 + 그리드 2칸」 고정이다**(17개 페이지 전수 대조).
+                    시설마다 사진이 3~5장 있어도 앞 3장만 쓴다. 객실 상세(6칸)와 다르다. -->
+            <div class="main_bnr inner" data-facility-bnr-section>
+              <div class="wide_img" data-facility-wide-image></div>
+              <div class="title_box">
+                <h3 data-facility-bnr-title></h3>
+                <p class="sub_txt" data-facility-bnr-description></p>
+              </div>
+              <ul class="bnr_wrap" data-facility-bnr-list></ul>
+            </div>
+
+            <div class="bg_wrap">
+              <!-- prettier-ignore -->
+              <div class="bg" style="background:url(images/common/bnr_bg.png) no-repeat 50% 100%;background-size:100% auto;"></div>
+              <!-- prettier-ignore -->
+              <div class="bg for_m" style="background:url(images/common/bnr_bg_m.webp) no-repeat 50% 100%;background-size:100% auto;"></div>
+              <div class="ico_wrap">
+                <!-- prettier-ignore -->
+                <div class="ico ico03" style="background:url(images/common/ico_kids03.png) no-repeat 100% 100%;background-size:auto 100%;"></div>
+                <!-- prettier-ignore -->
+                <div class="ico ico04" style="background:url(images/common/ico_kids04.png) no-repeat 100% 100%;background-size:auto 100%;"></div>
+                <!-- prettier-ignore -->
+                <div class="ico ico05" style="background:url(images/common/ico_kids05.png) no-repeat 100% 100%;background-size:100% auto;"></div>
+                <!-- prettier-ignore -->
+                <div class="ico ico06" style="background:url(images/common/ico_rabbit.png) no-repeat 100% 100%;background-size:100% auto;"></div>
+              </div>
+            </div>
+          </div>
+          <!--// sub_cont -->
+        </section>
+      </div>
+      <!--// container -->
+
+      <div id="footer-wrap"></div>
+    </div>
+
+    <script src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="//cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+    <script src="js/image-helpers.js"></script>
+    <script src="js/preview-handler.js"></script>
+    <script src="js/data-mapper/core/base-mapper.js"></script>
+    <script src="js/data-mapper/pages/header-footer-mapper.js"></script>
+    <script src="js/data-mapper/pages/facility-mapper.js"></script>
+    <script src="js/header-footer-loader.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/pages/facility.js"></script>
+  </body>
+</html>

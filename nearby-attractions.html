@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      html.tpl-loading body {
+        opacity: 0;
+      }
+      body {
+        opacity: 1;
+        transition: opacity 0.3s ease;
+      }
+    </style>
+    <script>
+      document.documentElement.classList.add('tpl-loading');
+      window.__tplReveal = function () {
+        document.documentElement.classList.remove('tpl-loading');
+      };
+      setTimeout(function () {
+        window.__tplReveal && window.__tplReveal();
+      }, 3000);
+    </script>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta property="og:type" content="website" />
+    <title data-page-title>춘천 남이섬 엘도라도 키즈 스파 펜션</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" type="text/css" href="styles/theme.css" />
+    <link rel="stylesheet" type="text/css" href="styles/reset.css" />
+    <link rel="stylesheet" type="text/css" href="styles/style.css" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="//cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css"
+    />
+    <!-- Open Graph Meta Tags for Social Media -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="춘천 남이섬 엘도라도 키즈 스파 펜션" />
+  <meta property="og:description" content="춘천 남이섬 인근 엘도라도 키즈 스파 펜션입니다. 유아용품완비, 엘리시안강촌, 북한강 리버뷰를 감상하며 스파와 바베큐를 즐겨보세요." />
+  <meta property="og:image" content="https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/BnUY7hjI5EoO.jpg" />
+  <meta property="og:url" content="https://xn--hq1ba96zrpnqtf5vlnvbfww.com" />
+
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="춘천 남이섬 엘도라도 키즈 스파 펜션" />
+  <meta name="twitter:description" content="춘천 남이섬 인근 엘도라도 키즈 스파 펜션입니다. 유아용품완비, 엘리시안강촌, 북한강 리버뷰를 감상하며 스파와 바베큐를 즐겨보세요." />
+  <meta name="twitter:image" content="https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/BnUY7hjI5EoO.jpg" />
+  <meta name="naver-site-verification" content="3c750a4d64e8e21e4499b8e4ec602386ab2aa2ef" />
+  <meta name="google-site-verification" content="kK7gqkRxy92GIO-eLmxQcGNND3vDI_cd-Gana1cBoFM" />
+</head>
+
+  <body oncontextmenu="return false;" onselectstart="return false" ondragstart="return false;">
+    <div id="wrap">
+      <div id="header-wrap"></div>
+
+      <div id="container">
+        <!-- 원본 travel.html -->
+        <section id="content" class="sub1_3 sub_travel">
+          <!-- 배경 한 장짜리 히어로(`.sub_wide_visual`, 500→190px 반응형).
+               문구는 원본이 고정이라 마크업에 정적으로 둔다. -->
+          <div class="sub_wide_visual" data-nearby-hero>
+            <div class="visual_txt"><h2>travel</h2></div>
+          </div>
+          <!--// sub_visual -->
+
+          <div class="sub_cont">
+            <div class="sub_cate_wrap">
+              <ul>
+                <li class="on"><a href="./nearby-attractions.html">주변여행지</a></li>
+              </ul>
+            </div>
+
+            <div class="title_box">
+              <h3 class="ff_notokr" data-nearby-title></h3>
+              <p class="sub_txt" data-nearby-description></p>
+            </div>
+
+            <!-- ── 주변여행지 목록 ──────────────────────────────────
+                 `.travel_list li > div > .img_box > img + .txt_box > h4 + p.cont + em`
+                 ⚠️ `.img_box` 는 **`<img>` 다**(배경이 아니다). index 카드와 다르다.
+                 ⚠️ `p.cont` 안의 `<span>` 은 자료출처, `<em>` 은 거리다.
+                    백오피스에 전용 필드가 없으면 만들지 않는다 — 빈 줄 여백이 남는다. -->
+            <ul class="travel_list" data-nearby-list></ul>
+
+            <div class="bg_wrap">
+              <!-- prettier-ignore -->
+              <div class="bg" style="background:url(images/common/bnr_bg.png) no-repeat 50% 100%;background-size:100% auto;"></div>
+              <!-- prettier-ignore -->
+              <div class="bg for_m" style="background:url(images/common/bnr_bg_m.webp) no-repeat 50% 100%;background-size:100% auto;"></div>
+              <div class="ico_wrap">
+                <!-- prettier-ignore -->
+                <div class="ico ico03" style="background:url(images/common/ico_kids03.png) no-repeat 100% 100%;background-size:auto 100%;"></div>
+                <!-- prettier-ignore -->
+                <div class="ico ico04" style="background:url(images/common/ico_kids04.png) no-repeat 100% 100%;background-size:auto 100%;"></div>
+                <!-- prettier-ignore -->
+                <div class="ico ico05" style="background:url(images/common/ico_kids05.png) no-repeat 100% 100%;background-size:100% auto;"></div>
+                <!-- prettier-ignore -->
+                <div class="ico ico06" style="background:url(images/common/ico_rabbit.png) no-repeat 100% 100%;background-size:100% auto;"></div>
+              </div>
+            </div>
+          </div>
+          <!--// sub_cont -->
+        </section>
+      </div>
+      <!--// container -->
+
+      <div id="footer-wrap"></div>
+    </div>
+
+    <script src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="//cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+    <script src="js/image-helpers.js"></script>
+    <script src="js/preview-handler.js"></script>
+    <script src="js/data-mapper/core/base-mapper.js"></script>
+    <script src="js/data-mapper/pages/header-footer-mapper.js"></script>
+    <script src="js/data-mapper/pages/nearby-attractions-mapper.js"></script>
+    <script src="js/header-footer-loader.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/pages/nearby-attractions.js"></script>
+  </body>
+</html>

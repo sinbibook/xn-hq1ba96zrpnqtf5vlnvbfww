@@ -1,0 +1,187 @@
+<!-- 원본 리우네.kr 의 `#header` 마크업.
+     ⚠️ 헤더는 **스크롤 반전형**이다. 최상단에서 `.on`(투명 배경 + 흰 글씨),
+        스크롤하면 `.on` 을 떼서 흰 배경이 된다. 토글은 js/common.js 의 syncHeader().
+        `.on` 은 여기 초기값으로 박아 둔다 — 원본도 마크업에 `class="header on"` 이다. -->
+<header id="header" class="header on">
+  <div class="hd_cont">
+    <div class="hd_inner">
+      <!-- 원본 로고는 2장을 겹쳐 두고 `.header.on` 여부로 바꿔 낀다
+           (투명 헤더 = 흰 로고 `logo.png` / 흰 헤더 = 컬러 로고 `logo_on.png`).
+           [data-logo-image] = 대표 로고(컬러) — 흰 헤더(스크롤 · 모바일)
+           [data-logo-white] = 흰 로고 칸(홈 > 마무리 섹션 사진 첫 장)이 있을 때만 투명 헤더에서 바꿔 낀다.
+           흰 로고 칸이 비면 대표 로고 한 장으로 두 상태를 다 쓴다(이미지 → 숙소 영문명 → placeholder). -->
+      <div class="logo">
+        <a href="./index.html">
+          <img src="data:," alt="" data-logo-image />
+          <img class="logo_white" src="data:," alt="" data-logo-white />
+          <span class="logo_text tpl-slot" data-property-name-en></span>
+          <span class="logo_sub" data-property-name></span>
+        </a>
+      </div>
+
+      <!-- ── PC 상단 메뉴 ──────────────────────────────────────
+           원본 대메뉴는 ABOUT / ROOMS / SPECIAL / RESERVE / TRAVEL / LOCATION 6개다.
+           ⚠️ `.depth_box` 는 **항목별로** 열린다 — `#header .depth1` mouseover 로
+              그 항목만 `.on`, `#header` mouseout 으로 전부 해제(js/common.js).
+              `.depth1.on .depth_box` 가 visibility/opacity 로 여는 클래스 방식이다.
+           ⚠️ ABOUT 서브에서 「외경보기」를 뺐다 — main.html 에 흡수했다. -->
+      <!-- ── PC 상단 메뉴 ──────────────────────────────────────
+           ⚠️ **메뉴가 두 벌로 갈린다.** 원본은 로고를 가운데 두고 좌우로 나눈다 —
+              `.hd_lnb01`(float:left)  ABOUT / ROOMS / SPECIAL
+              `.hd_lnb02`(float:right) RESERVE / TRAVEL / LOCATION
+              로고는 `.header .logo` 가 `left:50%` 절대배치로 그 사이에 뜬다.
+              한 벌로 합치면 로고가 메뉴를 덮어 원본 레이아웃이 깨진다.
+           ⚠️ `.depth_box` 는 **항목별로** 열린다 — `#header .depth1` mouseover 로
+              그 항목만 `.on`, `#header` mouseout 으로 전부 해제(js/common.js).
+           ⚠️ ABOUT 서브에서 「외경보기」를 뺐다 — main.html 에 흡수했다. -->
+      <div class="hd_lnb" id="hd_lnb">
+        <ul class="hd_lnb01">
+          <li class="depth1">
+            <a href="./main.html" class="depth1_a">ABOUT</a>
+            <ul class="depth_box">
+              <li><a href="./main.html">펜션소개</a></li>
+            </ul>
+          </li>
+          <li class="depth1">
+            <a href="./layout-map.html" class="depth1_a" data-rooms-link>ROOMS</a>
+            <!-- 「미리보기」는 layoutMap.enabled 로 켜고 끈다. 그 뒤로 객실이 붙는다. -->
+            <ul class="depth_box" data-rooms-submenu>
+              <li data-menu-id="layout-map"><a href="./layout-map.html">미리보기</a></li>
+            </ul>
+          </li>
+          <li class="depth1" data-special-menu>
+            <a href="./facility.html" class="depth1_a">SPECIAL</a>
+            <ul class="depth_box" data-special-submenu></ul>
+          </li>
+        </ul>
+        <ul class="hd_lnb02">
+          <li class="depth1">
+            <a href="./reservation.html" class="depth1_a">RESERVE</a>
+            <ul class="depth_box">
+              <li><a href="#" target="_blank" data-booking-link>예약하기</a></li>
+              <li><a href="./reservation.html">이용안내</a></li>
+            </ul>
+          </li>
+          <li class="depth1" data-travel-menu>
+            <a href="./nearby-attractions.html" class="depth1_a">TRAVEL</a>
+            <ul class="depth_box">
+              <li><a href="./nearby-attractions.html">주변여행지</a></li>
+            </ul>
+          </li>
+          <li class="depth1">
+            <a href="./directions.html" class="depth1_a">LOCATION</a>
+            <ul class="depth_box">
+              <li><a href="./directions.html">오시는길</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+
+      <!-- 원본은 예약 버튼도 2장 겹침이다(`reserve.png` / `reserve_on.png`).
+           로고와 같은 반전 방식이고 링크는 둘 다 realtimeBookingId 하나다. -->
+      <div class="hd_gnb">
+        <!-- 네이버·인스타그램 버튼 (원본 리우네/pinetreekids 헤더에는 없다 → 템플릿 구조 기준 위치)
+             PC·모바일 공통으로 `.hd_gnb` 맨 앞, 예약 아이콘(≤640 은 햄버거) 왼쪽에 [N][인스타].
+             data-* : data-homepage-socialLinks-blog (homepage.socialLinks.blog, 네이버 플레이스 주소)
+                      data-homepage-socialLinks-instagram (homepage.socialLinks.instagram)
+             값이 없으면 버튼째 숨긴다. 매핑 전 깜빡임 방지로 기본은 숨김 상태다.
+             ⚠️ `.header .hd_gnb a{display:none}` 이 모든 a 를 숨기므로 CSS 는 `a.btn_sns` 로 더 세게 연다. -->
+        <a
+          href="#!"
+          target="_blank"
+          rel="noopener"
+          class="btn_sns btn_naver"
+          aria-label="네이버"
+          style="display: none"
+          data-homepage-socialLinks-blog
+        >
+          <img src="images/n_logo.png" alt="" />
+        </a>
+        <a
+          href="#!"
+          target="_blank"
+          rel="noopener"
+          class="btn_sns btn_insta"
+          aria-label="인스타그램"
+          style="display: none"
+          data-homepage-socialLinks-instagram
+        >
+          <img src="images/insta_logo.png" alt="" />
+        </a>
+        <a
+          href="#"
+          target="_blank"
+          class="btn_reserve"
+          data-booking-link
+          style="
+            background: url(./images/common/reserve.png) no-repeat left;
+            background-size: auto 100%;
+          "
+        >
+          예약하기
+        </a>
+        <a
+          href="#"
+          target="_blank"
+          class="btn_reserve on"
+          data-booking-link
+          style="
+            background: url(./images/common/reserve_on.png) no-repeat left;
+            background-size: auto 100%;
+          "
+        >
+          예약하기
+        </a>
+        <a href="#" class="btn_menu" aria-label="메뉴 열기">
+          <span></span>
+          <span></span>
+          <span></span>
+        </a>
+      </div>
+    </div>
+    <!--// hd_inner -->
+
+    <!-- ⚠️ 죽은 요소다. CSS 에 기본 규칙이 없고 1023px 이하 `display:none !important`
+         하나뿐이다. 원본 마크업에 있으므로 자리만 유지한다. -->
+    <div class="hd_lnb_bg"></div>
+  </div>
+
+  <!-- ── 모바일 사이드 메뉴 ──────────────────────────────────
+       ⚠️ `<li>` 구조가 아니다. `.depth1`(제목 div) + `.depth_list`(항목 ul)를
+          번갈아 늘어놓은 평면 구조이고, 제목을 누르면 slideToggle 로 열린다.
+       ⚠️ PC 와 같은 `data-*` 를 쓴다 — 매퍼가 querySelectorAll 로 돌기 때문이다. -->
+  <div class="aside">
+    <div class="aisde_inner">
+      <div class="aside_box">
+        <div class="depth1">ABOUT</div>
+        <ul class="depth_list">
+          <li><a href="./main.html">펜션소개</a></li>
+        </ul>
+
+        <div class="depth1">ROOMS</div>
+        <ul class="depth_list" data-rooms-submenu>
+          <li data-menu-id="layout-map"><a href="./layout-map.html">미리보기</a></li>
+        </ul>
+
+        <div class="depth1" data-special-menu>SPECIAL</div>
+        <ul class="depth_list" data-special-submenu></ul>
+
+        <div class="depth1">RESERVE</div>
+        <ul class="depth_list">
+          <li><a href="#" target="_blank" data-booking-link>예약하기</a></li>
+          <li><a href="./reservation.html">이용안내</a></li>
+        </ul>
+
+        <div class="depth1" data-travel-menu>TRAVEL</div>
+        <ul class="depth_list">
+          <li><a href="./nearby-attractions.html">주변여행지</a></li>
+        </ul>
+
+        <div class="depth1">LOCATION</div>
+        <ul class="depth_list">
+          <li><a href="./directions.html">오시는길</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</header>

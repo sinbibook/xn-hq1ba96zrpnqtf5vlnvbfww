@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- 렌더 게이트: 매핑 전 placeholder 깜빡임 방지 (매핑 완료 시 페이드인) -->
+    <style>
+      html.tpl-loading body {
+        opacity: 0;
+      }
+      body {
+        opacity: 1;
+        transition: opacity 0.3s ease;
+      }
+    </style>
+    <script>
+      document.documentElement.classList.add('tpl-loading');
+      window.__tplReveal = function () {
+        document.documentElement.classList.remove('tpl-loading');
+      };
+      setTimeout(function () {
+        window.__tplReveal && window.__tplReveal();
+      }, 3000);
+    </script>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta property="og:type" content="website" />
+    <title data-page-title>춘천 남이섬 엘도라도 키즈 스파 펜션</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" type="text/css" href="styles/theme.css" />
+    <link rel="stylesheet" type="text/css" href="styles/reset.css" />
+    <link rel="stylesheet" type="text/css" href="styles/style.css" />
+    <style>
+      /* ── 404 — t-template-KIDS2 스킨 ────────────────────────────
+         ⚠️ 헤더가 `position:fixed` 이고 최상단에서 **투명**(`.header.on`)이다.
+            흰 배경 위에 흰 글씨 메뉴가 올라가면 안 보이므로, 이 페이지는
+            `js/pages/not-found.js` 가 `.on` 을 떼도록 두고 위 여백을 넉넉히 준다.
+         ⚠️ 버튼은 스킨의 밝은 배경용 규격을 따른다 —
+            `.table_wrap .btn_wrap .btn_reserve` 와 같은 **점선 코랄** 테두리.
+         ⚠️ 영문은 `Pacifico`(--font-en-main), 본문은 흐린 코랄 `#bd9c8c` 다. */
+      .sub_404 {
+        position: relative;
+        overflow: hidden;
+      }
+      .error_wrap {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 70vh;
+        text-align: center;
+        padding: 220px 20px 160px;
+        position: relative;
+      }
+      .error_wrap .error_code {
+        font-size: 130px;
+        line-height: 0.9;
+        margin-bottom: 24px;
+        color: var(--color-secondary);
+        font-family: var(--font-en-main), cursive;
+      }
+      .error_wrap .error_title {
+        font-size: 28px;
+        line-height: 1.2;
+        font-weight: 400;
+        color: var(--color-secondary);
+        margin-bottom: 18px;
+        font-family: var(--font-ko-main);
+      }
+      .error_wrap .error_msg {
+        font-size: 16px;
+        color: #bd9c8c;
+        line-height: 1.8;
+        font-weight: 300;
+        word-break: keep-all;
+      }
+      .error_wrap .btn_wrap {
+        margin-top: 50px;
+      }
+      .error_wrap .btn_wrap .btn_reserve {
+        color: #e59872;
+        border-color: #e59872;
+        border-style: dashed;
+        background: #fff;
+      }
+      .error_wrap .btn_wrap .btn_reserve:hover {
+        color: #fff;
+        background: #e59872;
+      }
+      @media only screen and (max-width: 1023px) {
+        .error_wrap {
+          padding: 170px 20px 120px;
+        }
+        .error_wrap .error_code {
+          font-size: 100px;
+        }
+      }
+      @media only screen and (max-width: 640px) {
+        .error_wrap {
+          padding: 130px 20px 90px;
+          min-height: 60vh;
+        }
+        .error_wrap .error_code {
+          font-size: 70px;
+        }
+        .error_wrap .error_title {
+          font-size: 20px;
+        }
+        .error_wrap .error_msg {
+          font-size: 14px;
+        }
+        .error_wrap .btn_wrap .btn_reserve {
+          font-size: 16px;
+        }
+      }
+    </style>
+    <!-- Open Graph Meta Tags for Social Media -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="춘천 남이섬 엘도라도 키즈 스파 펜션" />
+  <meta property="og:description" content="춘천 남이섬 인근 엘도라도 키즈 스파 펜션입니다. 유아용품완비, 엘리시안강촌, 북한강 리버뷰를 감상하며 스파와 바베큐를 즐겨보세요." />
+  <meta property="og:image" content="https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/BnUY7hjI5EoO.jpg" />
+  <meta property="og:url" content="https://xn--hq1ba96zrpnqtf5vlnvbfww.com" />
+
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="춘천 남이섬 엘도라도 키즈 스파 펜션" />
+  <meta name="twitter:description" content="춘천 남이섬 인근 엘도라도 키즈 스파 펜션입니다. 유아용품완비, 엘리시안강촌, 북한강 리버뷰를 감상하며 스파와 바베큐를 즐겨보세요." />
+  <meta name="twitter:image" content="https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/06/BnUY7hjI5EoO.jpg" />
+  <meta name="naver-site-verification" content="3c750a4d64e8e21e4499b8e4ec602386ab2aa2ef" />
+  <meta name="google-site-verification" content="kK7gqkRxy92GIO-eLmxQcGNND3vDI_cd-Gana1cBoFM" />
+</head>
+
+  <body oncontextmenu="return false;" onselectstart="return false" ondragstart="return false;">
+    <div id="wrap">
+      <div id="header-wrap"></div>
+
+      <div id="container">
+        <section id="content" class="sub_404">
+          <div class="error_wrap">
+            <div>
+              <div class="error_code">404</div>
+              <h1 class="error_title">페이지를 찾을 수 없습니다.</h1>
+              <p class="error_msg">
+                요청하신 페이지가 존재하지 않거나 비활성화되었습니다.
+                <br />
+                아래 버튼을 눌러 홈으로 돌아가주세요.
+              </p>
+              <div class="btn_wrap">
+                <a href="./index.html" class="btn_reserve">홈으로 돌아가기</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 스킨 장식 — 다른 서브 페이지와 같은 구성(구름·아이·토끼). -->
+          <div class="bg_wrap">
+            <!-- prettier-ignore -->
+            <div class="bg" style="background:url(images/common/bnr_bg.png) no-repeat 50% 100%;background-size:100% auto;"></div>
+            <!-- prettier-ignore -->
+            <div class="bg for_m" style="background:url(images/common/bnr_bg_m.webp) no-repeat 50% 100%;background-size:100% auto;"></div>
+            <div class="ico_wrap">
+              <!-- prettier-ignore -->
+              <div class="ico ico03" style="background:url(images/common/ico_kids03.png) no-repeat 100% 100%;background-size:auto 100%;"></div>
+              <!-- prettier-ignore -->
+              <div class="ico ico04" style="background:url(images/common/ico_kids04.png) no-repeat 100% 100%;background-size:auto 100%;"></div>
+              <!-- prettier-ignore -->
+              <div class="ico ico05" style="background:url(images/common/ico_kids05.png) no-repeat 100% 100%;background-size:100% auto;"></div>
+              <!-- prettier-ignore -->
+              <div class="ico ico06" style="background:url(images/common/ico_rabbit.png) no-repeat 100% 100%;background-size:100% auto;"></div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div id="footer-wrap"></div>
+    </div>
+
+    <script src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="js/image-helpers.js"></script>
+    <script src="js/preview-handler.js"></script>
+    <script src="js/data-mapper/core/base-mapper.js"></script>
+    <script src="js/data-mapper/pages/header-footer-mapper.js"></script>
+    <script src="js/header-footer-loader.js"></script>
+    <script src="js/common.js"></script>
+    <!-- 프리뷰에서 비노출 → 404 로 온 뒤 다시 노출로 바뀌면 원래 페이지로 되돌린다 -->
+    <script src="js/pages/not-found.js"></script>
+  </body>
+</html>
